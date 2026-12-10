@@ -1,0 +1,48 @@
+.prod_card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.prod_card figure {
+    margin: 0;
+}
+
+.prod_card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.prod_card h2 {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin: 16px 0 8px;
+}
+
+.prod_card h2 a {
+    text-decoration: none;
+}
+
+.card_desc {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    margin: 0 0 16px;
+    line-height: 1.5;
+}
+
+.card_rodape {
+    margin: auto 0 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.prod_card h2 a {
+    color: #c5a028; /* troque a cor aqui */
+}
